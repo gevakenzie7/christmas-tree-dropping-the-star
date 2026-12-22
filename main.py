@@ -31,6 +31,7 @@ def validate(entry: str) -> None:
     assert entry.endswith("dropping the star on him."), "tree acts, sting last"
     # Causality: secret first, failure second, punishment last.
     assert entry.index("ring") < entry.index("candle") < entry.index("star")
+    assert entry.count("Greg") == 1 and entry.count("Mia") == 1, "named pair"
 
 
 def main() -> None:
